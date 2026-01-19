@@ -12,9 +12,8 @@ import Login from "./Login";
 import PostForm from "./post-form/PostForm";
 import PostCard from "./PostCard";
 import AuthLayout from "./AuthLayout";
-
-
-
+import ReadingProgress from "./ReadingProgress";
+import SearchBar from "./SearchBar";
 
 export { 
     Header,
@@ -30,7 +29,9 @@ export {
     Login,
     PostForm,
     PostCard,
-    AuthLayout
+    AuthLayout,
+    ReadingProgress,
+    SearchBar
 };
 // This file serves as an index for exporting components from the components directory.
 // It allows for cleaner imports in other parts of the application.
